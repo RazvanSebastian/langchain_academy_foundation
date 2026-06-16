@@ -1,0 +1,13 @@
+# Match any .env file in the root directory or any subfolder
+.env
+**/.env
+.env.*
+**/.env.*
+
+# Still allow example templates to be tracked anywhere
+!.env.example
+!**/.env.example
+
+# JetBrains IDEs (PyCharm, IntelliJ, etc.)
+.idea/
+*.iml
